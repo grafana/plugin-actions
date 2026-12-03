@@ -1,5 +1,24 @@
 # Changelog
 
+## [4.0.2](https://github.com/grafana/plugin-actions/compare/e2e-version/v4.0.1...e2e-version/v4.0.2) (2026-12-03)
+
+
+### 🔧 Chores
+
+* **deps:** lock file maintenance ([#468](https://github.com/grafana/plugin-actions/issues/468)) ([2d94bed](https://github.com/grafana/plugin-actions/commit/2d94bed3b0179ab5fc010e1a06e210a9c34b27ca))
+* **deps:** lock file maintenance ([#470](https://github.com/grafana/plugin-actions/issues/470)) ([e7fea9f](https://github.com/grafana/plugin-actions/commit/e7fea9f6ced4d81042a138dd8afe2997120f1f2a))
+* **deps:** lock file maintenance ([#476](https://github.com/grafana/plugin-actions/issues/476)) ([8defd0e](https://github.com/grafana/plugin-actions/commit/8defd0e6a757e95dea3b97a5f93211d0dbb98e3e))
+* **deps:** lock file maintenance ([#482](https://github.com/grafana/plugin-actions/issues/482)) ([1d3a060](https://github.com/grafana/plugin-actions/commit/1d3a06073ffb85fb6e6687737007624f4cdb8353))
+* **deps:** lock file maintenance ([#485](https://github.com/grafana/plugin-actions/issues/485)) ([a1a3dcb](https://github.com/grafana/plugin-actions/commit/a1a3dcb0012d7e9844b12e6d9e8fe87f5be1a5ef))
+* **deps:** lock file maintenance ([#486](https://github.com/grafana/plugin-actions/issues/486)) ([0cb4f40](https://github.com/grafana/plugin-actions/commit/0cb4f40dcb16733c2975b23a91e77b0f0873b2ec))
+* **deps:** lock file maintenance ([#488](https://github.com/grafana/plugin-actions/issues/488)) ([084fecf](https://github.com/grafana/plugin-actions/commit/084fecf1d75a10e5287c2291063c186d2e764a43))
+* **deps:** lock file maintenance ([#492](https://github.com/grafana/plugin-actions/issues/492)) ([47fc7e0](https://github.com/grafana/plugin-actions/commit/47fc7e0c10a102ec6550a57fb7c39ffaf9c0f9d0))
+* **deps:** lock file maintenance ([#493](https://github.com/grafana/plugin-actions/issues/493)) ([d8dd56e](https://github.com/grafana/plugin-actions/commit/d8dd56e935bdc01298134e36d2500475b366dcc7))
+* **deps:** lock file maintenance ([#494](https://github.com/grafana/plugin-actions/issues/494)) ([bdb36d9](https://github.com/grafana/plugin-actions/commit/bdb36d9afce1f856e643390a958c2db332dcc7fa))
+* **deps:** lock file maintenance ([#495](https://github.com/grafana/plugin-actions/issues/495)) ([2e51648](https://github.com/grafana/plugin-actions/commit/2e5164824c7b6ba441057df24e28f0ed15600914))
+* **deps:** update dependency node to v26.14.0 ([#497](https://github.com/grafana/plugin-actions/issues/497)) ([5799a9c](https://github.com/grafana/plugin-actions/commit/5799a9c2ebd97dabc280735b45b48e891e3083c5))
+* **deps:** update npm to v12.2.3 ([#473](https://github.com/grafana/plugin-actions/issues/473)) ([cf3cfcc](https://github.com/grafana/plugin-actions/commit/cf3cfcc27f9fdc2b89f435f95286d8ce6ce4571b))
+
 ## [4.0.1](https://github.com/grafana/plugin-actions/compare/e2e-version/v4.0.0...e2e-version/v4.0.1) (2026-11-17)
 
 

@@ -57,7 +57,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - uses: grafana/plugin-actions/bundle-size@bundle-size/v1.1.2
+      - uses: grafana/plugin-actions/bundle-size@bundle-size/v1.1.3
 ```
 <!-- x-release-please-end-version -->
 

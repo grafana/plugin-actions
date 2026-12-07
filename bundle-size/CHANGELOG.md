@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.3](https://github.com/grafana/plugin-actions/compare/bundle-size/v1.1.2...bundle-size/v1.1.3) (2026-12-07)
+
+
+### 🔧 Chores
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#503](https://github.com/grafana/plugin-actions/issues/503)) ([2f439af](https://github.com/grafana/plugin-actions/commit/2f439af81184a35a7ab30809331fbd18939cc653))
+
 ## [1.1.2](https://github.com/grafana/plugin-actions/compare/bundle-size/v1.1.1...bundle-size/v1.1.2) (2026-11-04)
 
 

@@ -10,7 +10,7 @@ inputs:
     required: false
     default: "main"
   node-version:
-    description: "Version of node. Defaults to the plugin's .nvmrc, or 22 when there is none."
+    description: "Version of node. Defaults to the plugin's .nvmrc, or 24 when there is none."
     required: false
     default: ""
   working-directory:
@@ -69,7 +69,7 @@ runs:
         elif [ -f "$NVMRC" ]; then
           echo "file=$NVMRC" >> "$GITHUB_OUTPUT"
         else
-          echo "version=22" >> "$GITHUB_OUTPUT"
+          echo "version=24" >> "$GITHUB_OUTPUT"
         fi
 
     - name: Setup Node.js

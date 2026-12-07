@@ -106,8 +106,12 @@ runs:
       if: steps.compare-versions.outputs.update_needed == 'true'
       working-directory: ${{ inputs.working-directory }}
       run: |
-        ${{ steps.package-manager.outputs.execCmd }} @grafana/create-plugin update
+        ${{ steps.package-manager.outputs.execCmd }} "@grafana/create-plugin@${LATEST_VERSION}" update
       shell: bash
+      env:
+        # Without a version the package manager picks the newest release whose
+        # engines match the runner's Node, which can be far older than latest.
+        LATEST_VERSION: ${{ steps.get-latest-version.outputs.latest_version }}
 
     # check if the update command produced any file changes,
     # if not we can skip the commit and PR creation

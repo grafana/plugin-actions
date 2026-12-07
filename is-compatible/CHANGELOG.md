@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/grafana/plugin-actions/compare/is-compatible/v1.1.0...is-compatible/v1.1.1) (2026-12-07)
+
+
+### 🔧 Chores
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#503](https://github.com/grafana/plugin-actions/issues/503)) ([2f439af](https://github.com/grafana/plugin-actions/commit/2f439af81184a35a7ab30809331fbd18939cc653))
+
 ## [1.1.0](https://github.com/grafana/plugin-actions/compare/is-compatible/v1.0.4...is-compatible/v1.1.0) (2026-10-29)
 
 

@@ -10,9 +10,9 @@ inputs:
     required: false
     default: "main"
   node-version:
-    description: "Version of node"
+    description: "Version of node. Defaults to the plugin's .nvmrc, or 24 when there is none."
     required: false
-    default: "22"
+    default: ""
   working-directory:
     description: "Relative path to the plugin directory within the repository. Defaults to the repository root."
     required: false
@@ -57,10 +57,26 @@ runs:
       with:
         version: ${{ steps.package-manager.outputs.version }}
 
+    - name: Determine Node version
+      id: node-version
+      shell: bash
+      env:
+        NODE_VERSION: ${{ inputs.node-version }}
+        NVMRC: ${{ inputs.working-directory }}/.nvmrc
+      run: |
+        if [ -n "$NODE_VERSION" ]; then
+          echo "version=$NODE_VERSION" >> "$GITHUB_OUTPUT"
+        elif [ -f "$NVMRC" ]; then
+          echo "file=$NVMRC" >> "$GITHUB_OUTPUT"
+        else
+          echo "version=24" >> "$GITHUB_OUTPUT"
+        fi
+
     - name: Setup Node.js
       uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
       with:
-        node-version: "${{ inputs.node-version }}"
+        node-version: ${{ steps.node-version.outputs.version }}
+        node-version-file: ${{ steps.node-version.outputs.file }}
         cache: ${{ steps.package-manager.outputs.name }}
         cache-dependency-path: ${{ steps.package-manager.outputs.lockFilePath }}
 
@@ -106,8 +122,12 @@ runs:
       if: steps.compare-versions.outputs.update_needed == 'true'
       working-directory: ${{ inputs.working-directory }}
       run: |
-        ${{ steps.package-manager.outputs.execCmd }} @grafana/create-plugin update
+        ${{ steps.package-manager.outputs.execCmd }} "@grafana/create-plugin@${LATEST_VERSION}" update
       shell: bash
+      env:
+        # Without a version the package manager picks the newest release whose
+        # engines match the runner's Node, which can be far older than latest.
+        LATEST_VERSION: ${{ steps.get-latest-version.outputs.latest_version }}
 
     # check if the update command produced any file changes,
     # if not we can skip the commit and PR creation

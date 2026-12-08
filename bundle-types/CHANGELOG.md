@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/grafana/plugin-actions/compare/bundle-types/v2.0.0...bundle-types/v2.0.1) (2026-12-08)
+
+
+### 🔧 Chores
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#503](https://github.com/grafana/plugin-actions/issues/503)) ([2f439af](https://github.com/grafana/plugin-actions/commit/2f439af81184a35a7ab30809331fbd18939cc653))
+
 ## [2.0.0](https://github.com/grafana/plugin-actions/compare/bundle-types/v1.0.8...bundle-types/v2.0.0) (2026-11-03)
 
 

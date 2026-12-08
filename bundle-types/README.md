@@ -39,7 +39,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: grafana/plugin-actions/bundle-types@bundle-types/v2.0.0
+      - uses: grafana/plugin-actions/bundle-types@bundle-types/v2.0.1
 ```
 <!-- x-release-please-end-version -->
 

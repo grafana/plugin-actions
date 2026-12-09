@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.0.4](https://github.com/grafana/plugin-actions/compare/package-plugin/v2.0.3...package-plugin/v2.0.4) (2026-12-09)
+
+
+### 🔧 Chores
+
+* **deps:** update actions/setup-go action to v7.1.0 ([#474](https://github.com/grafana/plugin-actions/issues/474)) ([9acdf28](https://github.com/grafana/plugin-actions/commit/9acdf28fece8a37719ec6b0bf07dfc55ab2caf8f))
+* **deps:** update actions/setup-node action to v7.2.0 ([#503](https://github.com/grafana/plugin-actions/issues/503)) ([2f439af](https://github.com/grafana/plugin-actions/commit/2f439af81184a35a7ab30809331fbd18939cc653))
+* **deps:** update dependency @grafana/plugin-docs-cli to v1 ([#463](https://github.com/grafana/plugin-actions/issues/463)) ([180f00d](https://github.com/grafana/plugin-actions/commit/180f00df67a1e078272c31b08587c04c25528fb6))
+* **deps:** update dependency @grafana/plugin-docs-cli to v1.1.0 ([#491](https://github.com/grafana/plugin-actions/issues/491)) ([8d1b29f](https://github.com/grafana/plugin-actions/commit/8d1b29f0773cd0286bbae0db6a6c649a3ef8756e))
+* **deps:** update dependency @grafana/plugin-docs-cli to v1.2.0 ([#504](https://github.com/grafana/plugin-actions/issues/504)) ([de455b2](https://github.com/grafana/plugin-actions/commit/de455b2b058a9d46503b8cc693a4473dfb1e4f45))
+* **deps:** update dependency @grafana/plugin-validator to v0.53.11 ([#472](https://github.com/grafana/plugin-actions/issues/472)) ([b154f62](https://github.com/grafana/plugin-actions/commit/b154f62148e71eb64d4e09cc4fce499bf49946b7))
+* **deps:** update dependency @grafana/plugin-validator to v0.53.6 ([#460](https://github.com/grafana/plugin-actions/issues/460)) ([1033389](https://github.com/grafana/plugin-actions/commit/103338980a7c0b582e528db8bd560d10eace1419))
+* **deps:** update dependency @grafana/plugin-validator to v0.54.0 ([#479](https://github.com/grafana/plugin-actions/issues/479)) ([bc81b61](https://github.com/grafana/plugin-actions/commit/bc81b613a547cbbca8eeb39ddcce6c24cd74fd63))
+* **deps:** update dependency @grafana/plugin-validator to v0.54.1 ([#483](https://github.com/grafana/plugin-actions/issues/483)) ([0044fa1](https://github.com/grafana/plugin-actions/commit/0044fa1c01ad22a9e2d3e53518db1ebb1476ec7f))
+* **deps:** update dependency @grafana/plugin-validator to v0.57.0 ([#505](https://github.com/grafana/plugin-actions/issues/505)) ([1e4322f](https://github.com/grafana/plugin-actions/commit/1e4322ff6e05bea970fd23d9c7a2b1841d570af9))
+* **deps:** update dependency @grafana/plugin-validator to v0.57.1 ([#515](https://github.com/grafana/plugin-actions/issues/515)) ([da95c3f](https://github.com/grafana/plugin-actions/commit/da95c3f58ce7646ee165627b55825d93a8edd117))
+
 ## [2.0.3](https://github.com/grafana/plugin-actions/compare/package-plugin/v2.0.2...package-plugin/v2.0.3) (2026-11-10)
 
 

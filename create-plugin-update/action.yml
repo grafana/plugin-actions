@@ -82,7 +82,7 @@ runs:
 
     - name: Get latest version of create-plugin package
       id: get-latest-version
-      working-directory: ${{ inputs.working-directory }}
+      working-directory: ${{ runner.temp }} # Run outside the project so npm does not enforce devEngines.
       run: |
         echo "latest_version=$(npx -y @grafana/create-plugin@latest version | sed 's/.*@//' | sed 's/ *$//' | sed '/^$/d')" >> "$GITHUB_OUTPUT"
       shell: bash

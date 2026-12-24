@@ -1,5 +1,22 @@
 # Changelog
 
+## [3.0.0](https://github.com/grafana/plugin-actions/compare/build-plugin/v2.0.3...build-plugin/v3.0.0) (2026-12-24)
+
+
+### ⚠ BREAKING CHANGES
+
+* **build-plugin:** set default node-version to 24 ([#518](https://github.com/grafana/plugin-actions/issues/518))
+
+### 🎉 Features
+
+* **build-plugin:** set default node-version to 24 ([#518](https://github.com/grafana/plugin-actions/issues/518)) ([0819fee](https://github.com/grafana/plugin-actions/commit/0819fee8d66115b4cee06848391b54819c761c6f))
+
+
+### 🔧 Chores
+
+* **deps:** update softprops/action-gh-release action to v3.0.6 ([#523](https://github.com/grafana/plugin-actions/issues/523)) ([fdd56e9](https://github.com/grafana/plugin-actions/commit/fdd56e93d06239df68c44532508a80d5fbc59f0c))
+* **deps:** update softprops/action-gh-release action to v3.1.0 ([#541](https://github.com/grafana/plugin-actions/issues/541)) ([823f94f](https://github.com/grafana/plugin-actions/commit/823f94f22dff4d6e0ef0f731d4356b8858a0225b))
+
 ## [2.0.3](https://github.com/grafana/plugin-actions/compare/build-plugin/v2.0.2...build-plugin/v2.0.3) (2026-12-03)
 
 

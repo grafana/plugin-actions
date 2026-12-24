@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.2](https://github.com/grafana/plugin-actions/compare/is-compatible/v1.1.1...is-compatible/v1.1.2) (2026-12-24)
+
+
+### 🔧 Chores
+
+* **deps:** update marocchino/sticky-pull-request-comment action to v4 ([#526](https://github.com/grafana/plugin-actions/issues/526)) ([062503a](https://github.com/grafana/plugin-actions/commit/062503a7914293ef636a17d9fa9489c83db303b8))
+* **deps:** update marocchino/sticky-pull-request-comment action to v4.0.2 ([#535](https://github.com/grafana/plugin-actions/issues/535)) ([4f58c93](https://github.com/grafana/plugin-actions/commit/4f58c93ff80beb7506164450a6156481d19d08c1))
+
 ## [1.1.1](https://github.com/grafana/plugin-actions/compare/is-compatible/v1.1.0...is-compatible/v1.1.1) (2026-12-07)
 
 

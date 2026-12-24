@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.1](https://github.com/grafana/plugin-actions/compare/create-plugin-update/v3.0.0...create-plugin-update/v3.0.1) (2026-12-24)
+
+
+### 🐛 Bug Fixes
+
+* **create-plugin-update:** run version lookup outside the project directory ([#540](https://github.com/grafana/plugin-actions/issues/540)) ([f13db06](https://github.com/grafana/plugin-actions/commit/f13db0604d6ecaa89731fffabc64994a85f806ff))
+
 ## [3.0.0](https://github.com/grafana/plugin-actions/compare/create-plugin-update/v2.1.1...create-plugin-update/v3.0.0) (2026-12-07)
 
 

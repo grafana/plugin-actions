@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.1](https://github.com/grafana/plugin-actions/compare/build-plugin/v3.0.0...build-plugin/v3.0.1) (2026-12-30)
+
+
+### 🔧 Chores
+
+* **deps:** update softprops/action-gh-release action to v3.1.1 ([#547](https://github.com/grafana/plugin-actions/issues/547)) ([7e477fd](https://github.com/grafana/plugin-actions/commit/7e477fd926faa859ed7694accc85698f5fc31ff6))
+
 ## [3.0.0](https://github.com/grafana/plugin-actions/compare/build-plugin/v2.0.3...build-plugin/v3.0.0) (2026-12-24)
 
 
